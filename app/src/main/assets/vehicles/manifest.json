@@ -1,0 +1,4256 @@
+{
+  "version": 1,
+  "offlineOnly": true,
+  "brands": [
+    "Maruti Suzuki",
+    "Toyota",
+    "Tata",
+    "Ford",
+    "Hyundai",
+    "Honda",
+    "Nissan"
+  ],
+  "totalVehicles": 109,
+  "updatedAt": "2026-12-30T16:59:49.108Z",
+  "vehicles": [
+    {
+      "id": "maruti-suzuki-alto-k10",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "Alto K10",
+      "modelSlug": "alto-k10",
+      "generation": "3rd Gen",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "Std",
+        "LXi",
+        "VXi",
+        "VXi+"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/alto-k10",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-s-presso",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "S-Presso",
+      "modelSlug": "s-presso",
+      "generation": "1st Gen",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Micro SUV",
+      "variants": [
+        "Std",
+        "LXi",
+        "VXi",
+        "VXi+"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/s-presso",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-celerio",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "Celerio",
+      "modelSlug": "celerio",
+      "generation": "2nd Gen",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "LXi",
+        "VXi",
+        "ZXi",
+        "ZXi+"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/celerio",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-wagon-r",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "Wagon R",
+      "modelSlug": "wagon-r",
+      "generation": "3rd Gen",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "LXi",
+        "VXi",
+        "ZXi",
+        "ZXi+"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/wagon-r",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-swift",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "Swift",
+      "modelSlug": "swift",
+      "generation": "4th Gen",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "LXi",
+        "VXi",
+        "VXi(O)",
+        "ZXi",
+        "ZXi+"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/swift",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-dzire",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "Dzire",
+      "modelSlug": "dzire",
+      "generation": "4th Gen",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "LXi",
+        "VXi",
+        "ZXi",
+        "ZXi+"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/dzire",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-baleno",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "Baleno",
+      "modelSlug": "baleno",
+      "generation": "2nd Gen",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "Sigma",
+        "Delta",
+        "Zeta",
+        "Alpha"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/baleno",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-ignis",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "Ignis",
+      "modelSlug": "ignis",
+      "generation": "Facelift",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Micro SUV",
+      "variants": [
+        "Sigma",
+        "Delta",
+        "Zeta",
+        "Alpha"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/ignis",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-fronx",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "Fronx",
+      "modelSlug": "fronx",
+      "generation": "1st Gen",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV Coupe",
+      "variants": [
+        "Sigma",
+        "Delta",
+        "Delta+",
+        "Zeta",
+        "Alpha"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/fronx",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-brezza",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "Brezza",
+      "modelSlug": "brezza",
+      "generation": "2nd Gen",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Compact SUV",
+      "variants": [
+        "LXi",
+        "VXi",
+        "ZXi",
+        "ZXi+"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/brezza",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-ertiga",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "Ertiga",
+      "modelSlug": "ertiga",
+      "generation": "2nd Gen Facelift",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "MPV",
+      "variants": [
+        "LXi",
+        "VXi",
+        "ZXi",
+        "ZXi+"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/ertiga",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-xl6",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "XL6",
+      "modelSlug": "xl6",
+      "generation": "Facelift",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "MPV",
+      "variants": [
+        "Zeta",
+        "Alpha",
+        "Alpha+"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/xl6",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-ciaz",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "Ciaz",
+      "modelSlug": "ciaz",
+      "generation": "Facelift",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "Sigma",
+        "Delta",
+        "Zeta",
+        "Alpha"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/ciaz",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-grand-vitara",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "Grand Vitara",
+      "modelSlug": "grand-vitara",
+      "generation": "1st Gen",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "Sigma",
+        "Delta",
+        "Zeta",
+        "Alpha",
+        "Alpha+"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/grand-vitara",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-jimny",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "Jimny",
+      "modelSlug": "jimny",
+      "generation": "4th Gen (5-Door)",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "Zeta",
+        "Alpha"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/jimny",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-invicto",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "Invicto",
+      "modelSlug": "invicto",
+      "generation": "1st Gen",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "MPV",
+      "variants": [
+        "Zeta+",
+        "Alpha+"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/invicto",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "maruti-suzuki-eeco",
+      "brand": "Maruti Suzuki",
+      "brandSlug": "maruti-suzuki",
+      "model": "Eeco",
+      "modelSlug": "eeco",
+      "generation": "Facelift",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "MPV / Van",
+      "variants": [
+        "5-Str Std",
+        "5-Str AC",
+        "7-Str Std"
+      ],
+      "colors": [
+        "Pearl Arctic White",
+        "Splendid Silver",
+        "Grandeur Grey",
+        "Bluish Black",
+        "Sizzling Red"
+      ],
+      "assetDir": "vehicles/maruti-suzuki/eeco",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-glanza",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "Glanza",
+      "modelSlug": "glanza",
+      "generation": "2nd Gen",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "E",
+        "S",
+        "G",
+        "V"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/glanza",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-urban-cruiser-taisor",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "Urban Cruiser Taisor",
+      "modelSlug": "urban-cruiser-taisor",
+      "generation": "1st Gen",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV Coupe",
+      "variants": [
+        "E",
+        "S",
+        "S+",
+        "G",
+        "V"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/urban-cruiser-taisor",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-urban-cruiser-hyryder",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "Urban Cruiser Hyryder",
+      "modelSlug": "urban-cruiser-hyryder",
+      "generation": "1st Gen",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "E",
+        "S",
+        "G",
+        "V"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/urban-cruiser-hyryder",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-rumion",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "Rumion",
+      "modelSlug": "rumion",
+      "generation": "1st Gen",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "MPV",
+      "variants": [
+        "S",
+        "G",
+        "V"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/rumion",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-innova-crysta",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "Innova Crysta",
+      "modelSlug": "innova-crysta",
+      "generation": "2nd Gen Facelift",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "MPV",
+      "variants": [
+        "GX",
+        "GX+",
+        "VX",
+        "ZX"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/innova-crysta",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-innova-hycross",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "Innova Hycross",
+      "modelSlug": "innova-hycross",
+      "generation": "3rd Gen",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "MPV",
+      "variants": [
+        "GX",
+        "GX(O)",
+        "VX",
+        "VX(O)",
+        "ZX",
+        "ZX(O)"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/innova-hycross",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-fortuner",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "Fortuner",
+      "modelSlug": "fortuner",
+      "generation": "2nd Gen Facelift",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Full-Size SUV",
+      "variants": [
+        "4x2",
+        "4x4",
+        "GR-S"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/fortuner",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-fortuner-legender",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "Fortuner Legender",
+      "modelSlug": "fortuner-legender",
+      "generation": "2nd Gen Facelift",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Full-Size SUV",
+      "variants": [
+        "4x2",
+        "4x4"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/fortuner-legender",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-hilux",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "Hilux",
+      "modelSlug": "hilux",
+      "generation": "8th Gen Facelift",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Pickup Truck",
+      "variants": [
+        "Std",
+        "High"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/hilux",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-camry",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "Camry",
+      "modelSlug": "camry",
+      "generation": "9th Gen",
+      "years": [
+        2025,
+        2026
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "Elegance",
+        "Hybrid"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/camry",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-vellfire",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "Vellfire",
+      "modelSlug": "vellfire",
+      "generation": "4th Gen",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Luxury MPV",
+      "variants": [
+        "Hi",
+        "VIP Executive Lounge"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/vellfire",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-land-cruiser-300",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "Land Cruiser 300",
+      "modelSlug": "land-cruiser-300",
+      "generation": "300 Series",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Full-Size SUV",
+      "variants": [
+        "ZX",
+        "GR-S"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/land-cruiser-300",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-corolla-cross",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "Corolla Cross",
+      "modelSlug": "corolla-cross",
+      "generation": "1st Gen",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "G",
+        "V",
+        "Hybrid"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/corolla-cross",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-yaris",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "Yaris",
+      "modelSlug": "yaris",
+      "generation": "4th Gen",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "G",
+        "V",
+        "VX"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/yaris",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-rav4",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "RAV4",
+      "modelSlug": "rav4",
+      "generation": "5th Gen",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "GX",
+        "GXL",
+        "Cruiser",
+        "Hybrid"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/rav4",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "toyota-supra",
+      "brand": "Toyota",
+      "brandSlug": "toyota",
+      "model": "Supra",
+      "modelSlug": "supra",
+      "generation": "A90 / Mk5",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Sports Coupe",
+      "variants": [
+        "2.0",
+        "3.0",
+        "3.0 Premium"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Silver Metallic",
+        "Attitude Black",
+        "Avant Garde Bronze",
+        "Super White"
+      ],
+      "assetDir": "vehicles/toyota/supra",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "tata-tiago",
+      "brand": "Tata",
+      "brandSlug": "tata",
+      "model": "Tiago",
+      "modelSlug": "tiago",
+      "generation": "Facelift",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "XE",
+        "XM",
+        "XT",
+        "XZ+"
+      ],
+      "colors": [
+        "Daytona Grey",
+        "Oberon Black",
+        "Pristine White",
+        "Cosmic Gold",
+        "Pure Grey"
+      ],
+      "assetDir": "vehicles/tata/tiago",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "tata-tigor",
+      "brand": "Tata",
+      "brandSlug": "tata",
+      "model": "Tigor",
+      "modelSlug": "tigor",
+      "generation": "Facelift",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "XE",
+        "XM",
+        "XT",
+        "XZ+"
+      ],
+      "colors": [
+        "Daytona Grey",
+        "Oberon Black",
+        "Pristine White",
+        "Cosmic Gold",
+        "Pure Grey"
+      ],
+      "assetDir": "vehicles/tata/tigor",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "tata-altroz",
+      "brand": "Tata",
+      "brandSlug": "tata",
+      "model": "Altroz",
+      "modelSlug": "altroz",
+      "generation": "1st Gen",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "XE",
+        "XM+",
+        "XT",
+        "XZ",
+        "XZ+S",
+        "Racer"
+      ],
+      "colors": [
+        "Daytona Grey",
+        "Oberon Black",
+        "Pristine White",
+        "Cosmic Gold",
+        "Pure Grey"
+      ],
+      "assetDir": "vehicles/tata/altroz",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "tata-punch",
+      "brand": "Tata",
+      "brandSlug": "tata",
+      "model": "Punch",
+      "modelSlug": "punch",
+      "generation": "1st Gen",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Micro SUV",
+      "variants": [
+        "Pure",
+        "Adventure",
+        "Accomplished",
+        "Creative"
+      ],
+      "colors": [
+        "Daytona Grey",
+        "Oberon Black",
+        "Pristine White",
+        "Cosmic Gold",
+        "Pure Grey"
+      ],
+      "assetDir": "vehicles/tata/punch",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "tata-nexon",
+      "brand": "Tata",
+      "brandSlug": "tata",
+      "model": "Nexon",
+      "modelSlug": "nexon",
+      "generation": "2023 Facelift",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Compact SUV",
+      "variants": [
+        "Smart",
+        "Pure",
+        "Creative",
+        "Fearless"
+      ],
+      "colors": [
+        "Daytona Grey",
+        "Oberon Black",
+        "Pristine White",
+        "Cosmic Gold",
+        "Pure Grey"
+      ],
+      "assetDir": "vehicles/tata/nexon",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "tata-curvv",
+      "brand": "Tata",
+      "brandSlug": "tata",
+      "model": "Curvv",
+      "modelSlug": "curvv",
+      "generation": "1st Gen",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV Coupe",
+      "variants": [
+        "Smart",
+        "Pure+",
+        "Creative",
+        "Accomplished"
+      ],
+      "colors": [
+        "Daytona Grey",
+        "Oberon Black",
+        "Pristine White",
+        "Cosmic Gold",
+        "Pure Grey"
+      ],
+      "assetDir": "vehicles/tata/curvv",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "tata-harrier",
+      "brand": "Tata",
+      "brandSlug": "tata",
+      "model": "Harrier",
+      "modelSlug": "harrier",
+      "generation": "2023 Facelift",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "Smart",
+        "Pure+",
+        "Adventure+",
+        "Fearless+"
+      ],
+      "colors": [
+        "Daytona Grey",
+        "Oberon Black",
+        "Pristine White",
+        "Cosmic Gold",
+        "Pure Grey"
+      ],
+      "assetDir": "vehicles/tata/harrier",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "tata-safari",
+      "brand": "Tata",
+      "brandSlug": "tata",
+      "model": "Safari",
+      "modelSlug": "safari",
+      "generation": "2023 Facelift",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Full-Size SUV",
+      "variants": [
+        "Smart",
+        "Pure+",
+        "Adventure+",
+        "Accomplished+"
+      ],
+      "colors": [
+        "Daytona Grey",
+        "Oberon Black",
+        "Pristine White",
+        "Cosmic Gold",
+        "Pure Grey"
+      ],
+      "assetDir": "vehicles/tata/safari",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "tata-sierra",
+      "brand": "Tata",
+      "brandSlug": "tata",
+      "model": "Sierra",
+      "modelSlug": "sierra",
+      "generation": "2025 Production",
+      "years": [
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "Base",
+        "Mid",
+        "Top"
+      ],
+      "colors": [
+        "Daytona Grey",
+        "Oberon Black",
+        "Pristine White",
+        "Cosmic Gold",
+        "Pure Grey"
+      ],
+      "assetDir": "vehicles/tata/sierra",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "tata-tiago-ev",
+      "brand": "Tata",
+      "brandSlug": "tata",
+      "model": "Tiago EV",
+      "modelSlug": "tiago-ev",
+      "generation": "1st Gen",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Hatchback (EV)",
+      "variants": [
+        "XE",
+        "XT",
+        "XZ+",
+        "XZ+ Tech Lux"
+      ],
+      "colors": [
+        "Daytona Grey",
+        "Oberon Black",
+        "Pristine White",
+        "Cosmic Gold",
+        "Pure Grey"
+      ],
+      "assetDir": "vehicles/tata/tiago-ev",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "tata-tigor-ev",
+      "brand": "Tata",
+      "brandSlug": "tata",
+      "model": "Tigor EV",
+      "modelSlug": "tigor-ev",
+      "generation": "1st Gen",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Sedan (EV)",
+      "variants": [
+        "XE",
+        "XT",
+        "XZ+",
+        "XZ+ Lux"
+      ],
+      "colors": [
+        "Daytona Grey",
+        "Oberon Black",
+        "Pristine White",
+        "Cosmic Gold",
+        "Pure Grey"
+      ],
+      "assetDir": "vehicles/tata/tigor-ev",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "tata-punch-ev",
+      "brand": "Tata",
+      "brandSlug": "tata",
+      "model": "Punch EV",
+      "modelSlug": "punch-ev",
+      "generation": "1st Gen",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Micro SUV (EV)",
+      "variants": [
+        "Smart",
+        "Adventure",
+        "Empowered",
+        "Empowered+"
+      ],
+      "colors": [
+        "Daytona Grey",
+        "Oberon Black",
+        "Pristine White",
+        "Cosmic Gold",
+        "Pure Grey"
+      ],
+      "assetDir": "vehicles/tata/punch-ev",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "tata-nexon-ev",
+      "brand": "Tata",
+      "brandSlug": "tata",
+      "model": "Nexon EV",
+      "modelSlug": "nexon-ev",
+      "generation": "2023 Facelift",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Compact SUV (EV)",
+      "variants": [
+        "Creative",
+        "Fearless",
+        "Empowered",
+        "Empowered+"
+      ],
+      "colors": [
+        "Daytona Grey",
+        "Oberon Black",
+        "Pristine White",
+        "Cosmic Gold",
+        "Pure Grey"
+      ],
+      "assetDir": "vehicles/tata/nexon-ev",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "tata-curvv-ev",
+      "brand": "Tata",
+      "brandSlug": "tata",
+      "model": "Curvv EV",
+      "modelSlug": "curvv-ev",
+      "generation": "1st Gen",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV Coupe (EV)",
+      "variants": [
+        "Creative",
+        "Accomplished",
+        "Empowered+"
+      ],
+      "colors": [
+        "Daytona Grey",
+        "Oberon Black",
+        "Pristine White",
+        "Cosmic Gold",
+        "Pure Grey"
+      ],
+      "assetDir": "vehicles/tata/curvv-ev",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "ford-ecosport",
+      "brand": "Ford",
+      "brandSlug": "ford",
+      "model": "EcoSport",
+      "modelSlug": "ecosport",
+      "generation": "2nd Gen Facelift",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "bodyStyle": "Compact SUV",
+      "variants": [
+        "Ambiente",
+        "Trend",
+        "Titanium",
+        "S"
+      ],
+      "colors": [
+        "Shadow Black",
+        "Oxford White",
+        "Iconic Silver",
+        "Carbonized Grey",
+        "Rapid Red"
+      ],
+      "assetDir": "vehicles/ford/ecosport",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "ford-figo",
+      "brand": "Ford",
+      "brandSlug": "ford",
+      "model": "Figo",
+      "modelSlug": "figo",
+      "generation": "2nd Gen Facelift",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "Ambiente",
+        "Titanium",
+        "Titanium Blu"
+      ],
+      "colors": [
+        "Shadow Black",
+        "Oxford White",
+        "Iconic Silver",
+        "Carbonized Grey",
+        "Rapid Red"
+      ],
+      "assetDir": "vehicles/ford/figo",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "ford-aspire",
+      "brand": "Ford",
+      "brandSlug": "ford",
+      "model": "Aspire",
+      "modelSlug": "aspire",
+      "generation": "Facelift",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "Ambiente",
+        "Trend",
+        "Titanium",
+        "Titanium+"
+      ],
+      "colors": [
+        "Shadow Black",
+        "Oxford White",
+        "Iconic Silver",
+        "Carbonized Grey",
+        "Rapid Red"
+      ],
+      "assetDir": "vehicles/ford/aspire",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "ford-freestyle",
+      "brand": "Ford",
+      "brandSlug": "ford",
+      "model": "Freestyle",
+      "modelSlug": "freestyle",
+      "generation": "1st Gen",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "bodyStyle": "Micro SUV",
+      "variants": [
+        "Ambiente",
+        "Trend",
+        "Titanium",
+        "Flair"
+      ],
+      "colors": [
+        "Shadow Black",
+        "Oxford White",
+        "Iconic Silver",
+        "Carbonized Grey",
+        "Rapid Red"
+      ],
+      "assetDir": "vehicles/ford/freestyle",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "ford-endeavour-everest",
+      "brand": "Ford",
+      "brandSlug": "ford",
+      "model": "Endeavour / Everest",
+      "modelSlug": "endeavour-everest",
+      "generation": "3rd Gen",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Full-Size SUV",
+      "variants": [
+        "Trend",
+        "Titanium",
+        "Sport",
+        "Platinum"
+      ],
+      "colors": [
+        "Shadow Black",
+        "Oxford White",
+        "Iconic Silver",
+        "Carbonized Grey",
+        "Rapid Red"
+      ],
+      "assetDir": "vehicles/ford/endeavour-everest",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "ford-fiesta",
+      "brand": "Ford",
+      "brandSlug": "ford",
+      "model": "Fiesta",
+      "modelSlug": "fiesta",
+      "generation": "Mk8",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "Trend",
+        "Titanium",
+        "ST-Line",
+        "ST"
+      ],
+      "colors": [
+        "Shadow Black",
+        "Oxford White",
+        "Iconic Silver",
+        "Carbonized Grey",
+        "Rapid Red"
+      ],
+      "assetDir": "vehicles/ford/fiesta",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "ford-focus",
+      "brand": "Ford",
+      "brandSlug": "ford",
+      "model": "Focus",
+      "modelSlug": "focus",
+      "generation": "Mk4 Facelift",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "Titanium",
+        "ST-Line",
+        "Active",
+        "ST"
+      ],
+      "colors": [
+        "Shadow Black",
+        "Oxford White",
+        "Iconic Silver",
+        "Carbonized Grey",
+        "Rapid Red"
+      ],
+      "assetDir": "vehicles/ford/focus",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "ford-mustang",
+      "brand": "Ford",
+      "brandSlug": "ford",
+      "model": "Mustang",
+      "modelSlug": "mustang",
+      "generation": "S650 (7th Gen)",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Sports Coupe",
+      "variants": [
+        "EcoBoost",
+        "GT",
+        "Dark Horse"
+      ],
+      "colors": [
+        "Shadow Black",
+        "Oxford White",
+        "Iconic Silver",
+        "Carbonized Grey",
+        "Rapid Red"
+      ],
+      "assetDir": "vehicles/ford/mustang",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "ford-mustang-mach-e",
+      "brand": "Ford",
+      "brandSlug": "ford",
+      "model": "Mustang Mach-E",
+      "modelSlug": "mustang-mach-e",
+      "generation": "1st Gen",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV Coupe (EV)",
+      "variants": [
+        "Select",
+        "Premium",
+        "GT"
+      ],
+      "colors": [
+        "Shadow Black",
+        "Oxford White",
+        "Iconic Silver",
+        "Carbonized Grey",
+        "Rapid Red"
+      ],
+      "assetDir": "vehicles/ford/mustang-mach-e",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "ford-ranger",
+      "brand": "Ford",
+      "brandSlug": "ford",
+      "model": "Ranger",
+      "modelSlug": "ranger",
+      "generation": "T6.2",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Pickup Truck",
+      "variants": [
+        "XL",
+        "XLT",
+        "Wildtrak",
+        "Raptor"
+      ],
+      "colors": [
+        "Shadow Black",
+        "Oxford White",
+        "Iconic Silver",
+        "Carbonized Grey",
+        "Rapid Red"
+      ],
+      "assetDir": "vehicles/ford/ranger",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "ford-f-150",
+      "brand": "Ford",
+      "brandSlug": "ford",
+      "model": "F-150",
+      "modelSlug": "f-150",
+      "generation": "14th Gen Facelift",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Pickup Truck",
+      "variants": [
+        "XL",
+        "XLT",
+        "Lariat",
+        "King Ranch",
+        "Platinum"
+      ],
+      "colors": [
+        "Shadow Black",
+        "Oxford White",
+        "Iconic Silver",
+        "Carbonized Grey",
+        "Rapid Red"
+      ],
+      "assetDir": "vehicles/ford/f-150",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "ford-bronco",
+      "brand": "Ford",
+      "brandSlug": "ford",
+      "model": "Bronco",
+      "modelSlug": "bronco",
+      "generation": "6th Gen",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "Base",
+        "Big Bend",
+        "Badlands",
+        "Wildtrak"
+      ],
+      "colors": [
+        "Shadow Black",
+        "Oxford White",
+        "Iconic Silver",
+        "Carbonized Grey",
+        "Rapid Red"
+      ],
+      "assetDir": "vehicles/ford/bronco",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "ford-explorer",
+      "brand": "Ford",
+      "brandSlug": "ford",
+      "model": "Explorer",
+      "modelSlug": "explorer",
+      "generation": "6th Gen Facelift",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Full-Size SUV",
+      "variants": [
+        "Active",
+        "ST-Line",
+        "Platinum",
+        "ST"
+      ],
+      "colors": [
+        "Shadow Black",
+        "Oxford White",
+        "Iconic Silver",
+        "Carbonized Grey",
+        "Rapid Red"
+      ],
+      "assetDir": "vehicles/ford/explorer",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "ford-edge",
+      "brand": "Ford",
+      "brandSlug": "ford",
+      "model": "Edge",
+      "modelSlug": "edge",
+      "generation": "2nd Gen Facelift",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "SE",
+        "SEL",
+        "Titanium",
+        "ST"
+      ],
+      "colors": [
+        "Shadow Black",
+        "Oxford White",
+        "Iconic Silver",
+        "Carbonized Grey",
+        "Rapid Red"
+      ],
+      "assetDir": "vehicles/ford/edge",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "ford-territory",
+      "brand": "Ford",
+      "brandSlug": "ford",
+      "model": "Territory",
+      "modelSlug": "territory",
+      "generation": "2nd Gen",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Compact SUV",
+      "variants": [
+        "Ambiente",
+        "Trend",
+        "Titanium"
+      ],
+      "colors": [
+        "Shadow Black",
+        "Oxford White",
+        "Iconic Silver",
+        "Carbonized Grey",
+        "Rapid Red"
+      ],
+      "assetDir": "vehicles/ford/territory",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-grand-i10-nios",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Grand i10 Nios",
+      "modelSlug": "grand-i10-nios",
+      "generation": "3rd Gen Facelift",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "Era",
+        "Magna",
+        "Sportz",
+        "Asta"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/grand-i10-nios",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-i20",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "i20",
+      "modelSlug": "i20",
+      "generation": "3rd Gen Facelift",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "Era",
+        "Magna",
+        "Sportz",
+        "Asta",
+        "Asta(O)"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/i20",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-i20-n-line",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "i20 N Line",
+      "modelSlug": "i20-n-line",
+      "generation": "Facelift",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "N6",
+        "N8"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/i20-n-line",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-aura",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Aura",
+      "modelSlug": "aura",
+      "generation": "Facelift",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "E",
+        "S",
+        "SX",
+        "SX+"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/aura",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-exter",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Exter",
+      "modelSlug": "exter",
+      "generation": "1st Gen",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Micro SUV",
+      "variants": [
+        "EX",
+        "S",
+        "SX",
+        "SX(O)"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/exter",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-venue",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Venue",
+      "modelSlug": "venue",
+      "generation": "1st Gen Facelift",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Compact SUV",
+      "variants": [
+        "E",
+        "S",
+        "S+",
+        "SX",
+        "SX(O)"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/venue",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-venue-n-line",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Venue N Line",
+      "modelSlug": "venue-n-line",
+      "generation": "Facelift",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Compact SUV",
+      "variants": [
+        "N6",
+        "N8"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/venue-n-line",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-verna",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Verna",
+      "modelSlug": "verna",
+      "generation": "6th Gen",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "EX",
+        "S",
+        "SX",
+        "SX(O)"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/verna",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Creta",
+      "modelSlug": "creta",
+      "generation": "2nd Gen Facelift",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "E",
+        "EX",
+        "S",
+        "S(O)",
+        "SX",
+        "SX Tech",
+        "SX(O)"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/creta",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-creta-n-line",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Creta N Line",
+      "modelSlug": "creta-n-line",
+      "generation": "Facelift",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "N8",
+        "N10"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/creta-n-line",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-alcazar",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Alcazar",
+      "modelSlug": "alcazar",
+      "generation": "2024 Facelift",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "Executive",
+        "Prestige",
+        "Platinum",
+        "Signature"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/alcazar",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-tucson",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Tucson",
+      "modelSlug": "tucson",
+      "generation": "4th Gen",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "Platinum",
+        "Signature"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/tucson",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-ioniq-5",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Ioniq 5",
+      "modelSlug": "ioniq-5",
+      "generation": "1st Gen",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV Coupe (EV)",
+      "variants": [
+        "Standard",
+        "Long Range",
+        "AWD"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/ioniq-5",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-ioniq-6",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Ioniq 6",
+      "modelSlug": "ioniq-6",
+      "generation": "1st Gen",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Sedan (EV)",
+      "variants": [
+        "SE",
+        "SEL",
+        "Limited"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/ioniq-6",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-kona-electric",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Kona Electric",
+      "modelSlug": "kona-electric",
+      "generation": "2nd Gen",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Compact SUV (EV)",
+      "variants": [
+        "SE",
+        "SEL",
+        "Limited"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/kona-electric",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-elantra",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Elantra",
+      "modelSlug": "elantra",
+      "generation": "7th Gen Facelift",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "SE",
+        "SEL",
+        "Limited",
+        "N"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/elantra",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-sonata",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Sonata",
+      "modelSlug": "sonata",
+      "generation": "8th Gen Facelift",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "SEL",
+        "N Line",
+        "Hybrid"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/sonata",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-santa-fe",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Santa Fe",
+      "modelSlug": "santa-fe",
+      "generation": "5th Gen",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Full-Size SUV",
+      "variants": [
+        "SE",
+        "SEL",
+        "XRT",
+        "Limited",
+        "Calligraphy"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/santa-fe",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "hyundai-palisade",
+      "brand": "Hyundai",
+      "brandSlug": "hyundai",
+      "model": "Palisade",
+      "modelSlug": "palisade",
+      "generation": "1st Gen Facelift",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Full-Size SUV",
+      "variants": [
+        "SE",
+        "SEL",
+        "Limited",
+        "Calligraphy"
+      ],
+      "colors": [
+        "Abyss Black",
+        "Atlas White",
+        "Titan Grey",
+        "Typhoon Silver",
+        "Robust Emerald"
+      ],
+      "assetDir": "vehicles/hyundai/palisade",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "honda-amaze",
+      "brand": "Honda",
+      "brandSlug": "honda",
+      "model": "Amaze",
+      "modelSlug": "amaze",
+      "generation": "3rd Gen",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "V",
+        "VX",
+        "ZX"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Meteoroid Grey",
+        "Lunar Silver",
+        "Obsidian Blue",
+        "Golden Brown"
+      ],
+      "assetDir": "vehicles/honda/amaze",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "honda-city",
+      "brand": "Honda",
+      "brandSlug": "honda",
+      "model": "City",
+      "modelSlug": "city",
+      "generation": "5th Gen Facelift",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "SV",
+        "V",
+        "VX",
+        "ZX"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Meteoroid Grey",
+        "Lunar Silver",
+        "Obsidian Blue",
+        "Golden Brown"
+      ],
+      "assetDir": "vehicles/honda/city",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "honda-city-e-hev",
+      "brand": "Honda",
+      "brandSlug": "honda",
+      "model": "City e:HEV",
+      "modelSlug": "city-e-hev",
+      "generation": "5th Gen Facelift",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Sedan (Hybrid)",
+      "variants": [
+        "V",
+        "ZX"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Meteoroid Grey",
+        "Lunar Silver",
+        "Obsidian Blue",
+        "Golden Brown"
+      ],
+      "assetDir": "vehicles/honda/city-e-hev",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "honda-elevate",
+      "brand": "Honda",
+      "brandSlug": "honda",
+      "model": "Elevate",
+      "modelSlug": "elevate",
+      "generation": "1st Gen",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "SV",
+        "V",
+        "VX",
+        "ZX"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Meteoroid Grey",
+        "Lunar Silver",
+        "Obsidian Blue",
+        "Golden Brown"
+      ],
+      "assetDir": "vehicles/honda/elevate",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "honda-civic",
+      "brand": "Honda",
+      "brandSlug": "honda",
+      "model": "Civic",
+      "modelSlug": "civic",
+      "generation": "11th Gen",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "LX",
+        "Sport",
+        "Touring",
+        "Type R"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Meteoroid Grey",
+        "Lunar Silver",
+        "Obsidian Blue",
+        "Golden Brown"
+      ],
+      "assetDir": "vehicles/honda/civic",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "honda-accord",
+      "brand": "Honda",
+      "brandSlug": "honda",
+      "model": "Accord",
+      "modelSlug": "accord",
+      "generation": "11th Gen",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "LX",
+        "EX",
+        "Sport Hybrid",
+        "Touring"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Meteoroid Grey",
+        "Lunar Silver",
+        "Obsidian Blue",
+        "Golden Brown"
+      ],
+      "assetDir": "vehicles/honda/accord",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "honda-cr-v",
+      "brand": "Honda",
+      "brandSlug": "honda",
+      "model": "CR-V",
+      "modelSlug": "cr-v",
+      "generation": "6th Gen",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "LX",
+        "EX",
+        "Sport",
+        "Touring"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Meteoroid Grey",
+        "Lunar Silver",
+        "Obsidian Blue",
+        "Golden Brown"
+      ],
+      "assetDir": "vehicles/honda/cr-v",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "honda-hr-v",
+      "brand": "Honda",
+      "brandSlug": "honda",
+      "model": "HR-V",
+      "modelSlug": "hr-v",
+      "generation": "3rd Gen",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV Coupe",
+      "variants": [
+        "LX",
+        "Sport",
+        "EX-L"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Meteoroid Grey",
+        "Lunar Silver",
+        "Obsidian Blue",
+        "Golden Brown"
+      ],
+      "assetDir": "vehicles/honda/hr-v",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "honda-wr-v",
+      "brand": "Honda",
+      "brandSlug": "honda",
+      "model": "WR-V",
+      "modelSlug": "wr-v",
+      "generation": "2nd Gen",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Compact SUV",
+      "variants": [
+        "E",
+        "S",
+        "RS"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Meteoroid Grey",
+        "Lunar Silver",
+        "Obsidian Blue",
+        "Golden Brown"
+      ],
+      "assetDir": "vehicles/honda/wr-v",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "honda-jazz-fit",
+      "brand": "Honda",
+      "brandSlug": "honda",
+      "model": "Jazz / Fit",
+      "modelSlug": "jazz-fit",
+      "generation": "4th Gen",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Hatchback",
+      "variants": [
+        "Basic",
+        "Home",
+        "Crosstar",
+        "RS"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Meteoroid Grey",
+        "Lunar Silver",
+        "Obsidian Blue",
+        "Golden Brown"
+      ],
+      "assetDir": "vehicles/honda/jazz-fit",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "honda-br-v",
+      "brand": "Honda",
+      "brandSlug": "honda",
+      "model": "BR-V",
+      "modelSlug": "br-v",
+      "generation": "2nd Gen",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "MPV",
+      "variants": [
+        "S",
+        "E",
+        "Prestige"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Meteoroid Grey",
+        "Lunar Silver",
+        "Obsidian Blue",
+        "Golden Brown"
+      ],
+      "assetDir": "vehicles/honda/br-v",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "honda-odyssey",
+      "brand": "Honda",
+      "brandSlug": "honda",
+      "model": "Odyssey",
+      "modelSlug": "odyssey",
+      "generation": "5th Gen Facelift",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "MPV",
+      "variants": [
+        "EX-L",
+        "Sport",
+        "Touring",
+        "Elite"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Meteoroid Grey",
+        "Lunar Silver",
+        "Obsidian Blue",
+        "Golden Brown"
+      ],
+      "assetDir": "vehicles/honda/odyssey",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "honda-pilot",
+      "brand": "Honda",
+      "brandSlug": "honda",
+      "model": "Pilot",
+      "modelSlug": "pilot",
+      "generation": "4th Gen",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Full-Size SUV",
+      "variants": [
+        "Sport",
+        "EX-L",
+        "TrailSport",
+        "Touring",
+        "Elite"
+      ],
+      "colors": [
+        "Platinum White Pearl",
+        "Meteoroid Grey",
+        "Lunar Silver",
+        "Obsidian Blue",
+        "Golden Brown"
+      ],
+      "assetDir": "vehicles/honda/pilot",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "nissan-magnite",
+      "brand": "Nissan",
+      "brandSlug": "nissan",
+      "model": "Magnite",
+      "modelSlug": "magnite",
+      "generation": "2024 Facelift",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Compact SUV",
+      "variants": [
+        "Visia",
+        "Acenta",
+        "N-Connecta",
+        "Tekna",
+        "Tekna+"
+      ],
+      "colors": [
+        "Storm White",
+        "Onyx Black",
+        "Blade Silver",
+        "Sandstone Brown",
+        "Flare Garnet Red"
+      ],
+      "assetDir": "vehicles/nissan/magnite",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "nissan-kicks",
+      "brand": "Nissan",
+      "brandSlug": "nissan",
+      "model": "Kicks",
+      "modelSlug": "kicks",
+      "generation": "2nd Gen",
+      "years": [
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "S",
+        "SV",
+        "SR"
+      ],
+      "colors": [
+        "Storm White",
+        "Onyx Black",
+        "Blade Silver",
+        "Sandstone Brown",
+        "Flare Garnet Red"
+      ],
+      "assetDir": "vehicles/nissan/kicks",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "nissan-x-trail",
+      "brand": "Nissan",
+      "brandSlug": "nissan",
+      "model": "X-Trail",
+      "modelSlug": "x-trail",
+      "generation": "T33 (4th Gen)",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "ST",
+        "ST-L",
+        "Ti",
+        "Ti-L"
+      ],
+      "colors": [
+        "Storm White",
+        "Onyx Black",
+        "Blade Silver",
+        "Sandstone Brown",
+        "Flare Garnet Red"
+      ],
+      "assetDir": "vehicles/nissan/x-trail",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "nissan-qashqai",
+      "brand": "Nissan",
+      "brandSlug": "nissan",
+      "model": "Qashqai",
+      "modelSlug": "qashqai",
+      "generation": "J12 Facelift",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV",
+      "variants": [
+        "Visia",
+        "Acenta",
+        "N-Connecta",
+        "Tekna"
+      ],
+      "colors": [
+        "Storm White",
+        "Onyx Black",
+        "Blade Silver",
+        "Sandstone Brown",
+        "Flare Garnet Red"
+      ],
+      "assetDir": "vehicles/nissan/qashqai",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "nissan-juke",
+      "brand": "Nissan",
+      "brandSlug": "nissan",
+      "model": "Juke",
+      "modelSlug": "juke",
+      "generation": "F16 Facelift",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV Coupe",
+      "variants": [
+        "Acenta",
+        "N-Connecta",
+        "Tekna"
+      ],
+      "colors": [
+        "Storm White",
+        "Onyx Black",
+        "Blade Silver",
+        "Sandstone Brown",
+        "Flare Garnet Red"
+      ],
+      "assetDir": "vehicles/nissan/juke",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "nissan-terrano",
+      "brand": "Nissan",
+      "brandSlug": "nissan",
+      "model": "Terrano",
+      "modelSlug": "terrano",
+      "generation": "1st Gen",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "bodyStyle": "Compact SUV",
+      "variants": [
+        "XE",
+        "XL",
+        "XV"
+      ],
+      "colors": [
+        "Storm White",
+        "Onyx Black",
+        "Blade Silver",
+        "Sandstone Brown",
+        "Flare Garnet Red"
+      ],
+      "assetDir": "vehicles/nissan/terrano",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "nissan-sunny-versa",
+      "brand": "Nissan",
+      "brandSlug": "nissan",
+      "model": "Sunny / Versa",
+      "modelSlug": "sunny-versa",
+      "generation": "N18",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "S",
+        "SV",
+        "SR"
+      ],
+      "colors": [
+        "Storm White",
+        "Onyx Black",
+        "Blade Silver",
+        "Sandstone Brown",
+        "Flare Garnet Red"
+      ],
+      "assetDir": "vehicles/nissan/sunny-versa",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "nissan-sentra",
+      "brand": "Nissan",
+      "brandSlug": "nissan",
+      "model": "Sentra",
+      "modelSlug": "sentra",
+      "generation": "B18 Facelift",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "S",
+        "SV",
+        "SR"
+      ],
+      "colors": [
+        "Storm White",
+        "Onyx Black",
+        "Blade Silver",
+        "Sandstone Brown",
+        "Flare Garnet Red"
+      ],
+      "assetDir": "vehicles/nissan/sentra",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "nissan-altima",
+      "brand": "Nissan",
+      "brandSlug": "nissan",
+      "model": "Altima",
+      "modelSlug": "altima",
+      "generation": "L34 Facelift",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Sedan",
+      "variants": [
+        "S",
+        "SV",
+        "SR",
+        "SL"
+      ],
+      "colors": [
+        "Storm White",
+        "Onyx Black",
+        "Blade Silver",
+        "Sandstone Brown",
+        "Flare Garnet Red"
+      ],
+      "assetDir": "vehicles/nissan/altima",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "nissan-patrol",
+      "brand": "Nissan",
+      "brandSlug": "nissan",
+      "model": "Patrol",
+      "modelSlug": "patrol",
+      "generation": "Y63",
+      "years": [
+        2025,
+        2026
+      ],
+      "bodyStyle": "Full-Size SUV",
+      "variants": [
+        "XE",
+        "SE",
+        "LE",
+        "Platinum"
+      ],
+      "colors": [
+        "Storm White",
+        "Onyx Black",
+        "Blade Silver",
+        "Sandstone Brown",
+        "Flare Garnet Red"
+      ],
+      "assetDir": "vehicles/nissan/patrol",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "nissan-navara-frontier",
+      "brand": "Nissan",
+      "brandSlug": "nissan",
+      "model": "Navara / Frontier",
+      "modelSlug": "navara-frontier",
+      "generation": "D23 Facelift",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Pickup Truck",
+      "variants": [
+        "SL",
+        "ST",
+        "ST-X",
+        "PRO-4X"
+      ],
+      "colors": [
+        "Storm White",
+        "Onyx Black",
+        "Blade Silver",
+        "Sandstone Brown",
+        "Flare Garnet Red"
+      ],
+      "assetDir": "vehicles/nissan/navara-frontier",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "nissan-leaf",
+      "brand": "Nissan",
+      "brandSlug": "nissan",
+      "model": "Leaf",
+      "modelSlug": "leaf",
+      "generation": "2nd Gen",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "bodyStyle": "Hatchback (EV)",
+      "variants": [
+        "S",
+        "SV Plus"
+      ],
+      "colors": [
+        "Storm White",
+        "Onyx Black",
+        "Blade Silver",
+        "Sandstone Brown",
+        "Flare Garnet Red"
+      ],
+      "assetDir": "vehicles/nissan/leaf",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "nissan-ariya",
+      "brand": "Nissan",
+      "brandSlug": "nissan",
+      "model": "Ariya",
+      "modelSlug": "ariya",
+      "generation": "1st Gen",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "SUV Coupe (EV)",
+      "variants": [
+        "Engage",
+        "Venture+",
+        "Evolve+",
+        "Platinum+"
+      ],
+      "colors": [
+        "Storm White",
+        "Onyx Black",
+        "Blade Silver",
+        "Sandstone Brown",
+        "Flare Garnet Red"
+      ],
+      "assetDir": "vehicles/nissan/ariya",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "nissan-gt-r",
+      "brand": "Nissan",
+      "brandSlug": "nissan",
+      "model": "GT-R",
+      "modelSlug": "gt-r",
+      "generation": "R35",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "bodyStyle": "Sports Coupe",
+      "variants": [
+        "Premium",
+        "T-spec",
+        "NISMO"
+      ],
+      "colors": [
+        "Storm White",
+        "Onyx Black",
+        "Blade Silver",
+        "Sandstone Brown",
+        "Flare Garnet Red"
+      ],
+      "assetDir": "vehicles/nissan/gt-r",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    },
+    {
+      "id": "nissan-z",
+      "brand": "Nissan",
+      "brandSlug": "nissan",
+      "model": "Z",
+      "modelSlug": "z",
+      "generation": "RZ34",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "bodyStyle": "Sports Coupe",
+      "variants": [
+        "Sport",
+        "Performance",
+        "NISMO"
+      ],
+      "colors": [
+        "Storm White",
+        "Onyx Black",
+        "Blade Silver",
+        "Sandstone Brown",
+        "Flare Garnet Red"
+      ],
+      "assetDir": "vehicles/nissan/z",
+      "assets": {
+        "hero": null,
+        "thumbnail": null,
+        "interior": null,
+        "open": null,
+        "exterior360": {
+          "frames": 0,
+          "files": []
+        }
+      }
+    }
+  ]
+}

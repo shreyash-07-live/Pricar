@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PriCar</string>
+    <string name="media_service_label">PriCar Media Control</string>
+    <string name="nova_service_label">NOVA Wake Word</string>
+    <string name="nova_channel_name">NOVA Voice Assistant</string>
+    <string name="nova_channel_desc">Shows when PriCar is listening for the NOVA wake word.</string>
+</resources>
